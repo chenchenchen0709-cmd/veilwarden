@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/chenchenchen0709-cmd/veilwarden/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/chenchenchen0709-cmd/veilwarden/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
 # VEILWARDEN — Chart the Unmapped
 
 A complete, original space exploration game built for make.fun's
